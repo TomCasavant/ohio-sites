@@ -4,11 +4,11 @@ A (WIP) collection of central (and beyond) Ohio sites, feeds, calendars, and blo
 
 # Totals
 
-419 sites
+473 sites
 
-1380 feeds (rss/atom)
+1477 feeds (rss/atom)
 
-137 calendars (ical/ics)
+140 calendars (ical/ics)
 
 13 ActivityPub accounts
 
@@ -16,7 +16,7 @@ A (WIP) collection of central (and beyond) Ohio sites, feeds, calendars, and blo
 
 ---
 
-1959 Total
+2113 Total
 
 ## Add new site
 Just send it to me and I can add it in
