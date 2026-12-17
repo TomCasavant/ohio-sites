@@ -9,9 +9,12 @@
 		<outline type="rss" text="" title="" xmlUrl="https://discoverohiowines.com/comments/feed/" htmlUrl="" />
 		<outline type="rss" text="" title="" xmlUrl="https://discoverohiowines.com/feed/" htmlUrl="" />
 		<outline type="rss" text="" title="" xmlUrl="http://feeds.feedburner.com/OhioHistoryToday" htmlUrl="" />
+		<outline type="rss" text="" title="" xmlUrl="https://hopewellearthworks.org/events/feed/" htmlUrl="https://hopewellearthworks.org/" />
 		<outline type="rss" text="" title="" xmlUrl="https://myohiofun.com/comments/feed/" htmlUrl="" />
 		<outline type="rss" text="" title="" xmlUrl="https://myohiofun.com/feed/" htmlUrl="" />
+		<outline type="rss" text="" title="" xmlUrl="https://ohiocapitaljournal.com/feed/localFeed/" htmlUrl="https://ohiocapitaljournal.com/" />
 		<outline type="rss" text="Ohio Coffee Trail" title="Ohio Coffee Trail" xmlUrl="https://ohiocoffeetrail.com/feed/" htmlUrl="" />
+		<outline type="rss" text="" title="" xmlUrl="https://ohiocoopliving.com/rss.xml" htmlUrl="https://ohiocoopliving.com/" />
 		<outline type="rss" text="" title="" xmlUrl="https://ohiofestivals.net/feed/" htmlUrl="https://ohiofestivals.net/" />
 		<outline type="rss" text="" title="" xmlUrl="https://ohiofestivals.net/web-stories/feed/" htmlUrl="https://ohiofestivals.net/" />
 		<outline type="rss" text="" title="" xmlUrl="https://ohiogourdsociety.com/comments/feed/" htmlUrl="" />
@@ -34,6 +37,16 @@
 		<outline type="rss" text="" title="" xmlUrl="https://www.ofea.org/feed/" htmlUrl="" />
 		<outline type="rss" text="" title="" xmlUrl="https://www.ogs.org/comments/feed/" htmlUrl="" />
 		<outline type="rss" text="" title="" xmlUrl="https://www.ogs.org/feed/" htmlUrl="" />
+		<outline type="rss" text="" title="" xmlUrl="https://www.ohioapples.com/comments/feed/" htmlUrl="https://www.ohioapples.com/" />
+		<outline type="rss" text="" title="" xmlUrl="https://www.ohioapples.com/feed/" htmlUrl="https://www.ohioapples.com/" />
+		<outline type="rss" text="" title="" xmlUrl="https://www.ohiogenealogyexpress.com/atom" htmlUrl="https://www.ohiogenealogyexpress.com/" />
+		<outline type="rss" text="" title="" xmlUrl="https://www.ohiogenealogyexpress.com/comments/feed/" htmlUrl="https://www.ohiogenealogyexpress.com/" />
+		<outline type="rss" text="" title="" xmlUrl="https://www.ohiogenealogyexpress.com/feed" htmlUrl="https://www.ohiogenealogyexpress.com/" />
+		<outline type="rss" text="" title="" xmlUrl="https://www.ohiogenealogyexpress.com/rss" htmlUrl="https://www.ohiogenealogyexpress.com/" />
+		<outline type="rss" text="" title="" xmlUrl="https://www.ohiogenealogyexpress.com/rss.xml" htmlUrl="https://www.ohiogenealogyexpress.com/" />
+		<outline type="rss" text="" title="" xmlUrl="https://www.ohiogirltravels.com/comments/feed/" htmlUrl="https://www.ohiogirltravels.com/" />
+		<outline type="rss" text="" title="" xmlUrl="https://www.ohiogirltravels.com/feed/" htmlUrl="https://www.ohiogirltravels.com/" />
+		<outline type="rss" text="" title="" xmlUrl="https://www.ohiogirltravels.com/web-stories/feed/" htmlUrl="https://www.ohiogirltravels.com/" />
 		<outline type="rss" text="" title="" xmlUrl="https://www.ohiohistory.org/rss" htmlUrl="https://www.ohiohistory.org" />
 		<outline type="rss" text="Ohio Traveler" title="Ohio Traveler" xmlUrl="https://www.ohiotraveler.com/feed/" htmlUrl="https://www.ohiotraveler.com/" />
 		<outline type="rss" text="" title="" xmlUrl="https://www.supremecourt.ohio.gov/RSS/CNO/happening.aspx" htmlUrl="" />

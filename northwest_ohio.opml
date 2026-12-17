@@ -225,6 +225,9 @@
 		<outline type="rss" text="" title="" xmlUrl="https://utrockets.com/rss?path=wten" htmlUrl="" />
 		<outline type="rss" text="" title="" xmlUrl="https://utrockets.com/rss?path=wtrack" htmlUrl="" />
 		<outline type="rss" text="" title="" xmlUrl="https://utrockets.com/rss?path=wvball" htmlUrl="" />
+		<outline type="rss" text="" title="" xmlUrl="https://www.findlay.edu/feed/" htmlUrl="https://www.findlay.edu/" />
+		<outline type="rss" text="" title="" xmlUrl="https://www.findlayhancockchamber.com/comments/feed/" htmlUrl="https://www.findlayhancockchamber.com/" />
+		<outline type="rss" text="" title="" xmlUrl="https://www.findlayhancockchamber.com/feed/" htmlUrl="https://www.findlayhancockchamber.com/" />
 		<outline type="rss" text="" title="" xmlUrl="https://www.toledoblade.com/rss/a-e/art" htmlUrl="" />
 		<outline type="rss" text="" title="" xmlUrl="https://www.toledoblade.com/rss/a-e/books" htmlUrl="" />
 		<outline type="rss" text="" title="" xmlUrl="https://www.toledoblade.com/rss/a-e/culture" htmlUrl="" />
@@ -301,14 +304,14 @@
 		<outline type="rss" text="" title="" xmlUrl="https://www.toledoblade.com/rss/sports/tigers" htmlUrl="" />
 		<outline type="rss" text="" title="" xmlUrl="https://www.toledoblade.com/rss/sports/ut" htmlUrl="" />
 		<outline type="rss" text="" title="" xmlUrl="https://www.toledoblade.com/rss/sports/walleye" htmlUrl="" />
-		<outline type="rss" text="" title="" xmlUrl="https://www.wtol.com/feeds/syndication/rss/news" htmlUrl="" />
-		<outline type="rss" text="" title="" xmlUrl="https://www.wtol.com/feeds/syndication/rss/news/entertainment-news" htmlUrl="" />
-		<outline type="rss" text="" title="" xmlUrl="https://www.wtol.com/feeds/syndication/rss/news/local" htmlUrl="" />
-		<outline type="rss" text="" title="" xmlUrl="https://www.wtol.com/feeds/syndication/rss/news/nation-world" htmlUrl="" />
-		<outline type="rss" text="" title="" xmlUrl="https://www.wtol.com/feeds/syndication/rss/news/politics" htmlUrl="" />
-		<outline type="rss" text="" title="" xmlUrl="https://www.wtol.com/feeds/syndication/rss/news/verify" htmlUrl="" />
-		<outline type="rss" text="" title="" xmlUrl="https://www.wtol.com/feeds/syndication/rss/sports" htmlUrl="" />
-		<outline type="rss" text="" title="" xmlUrl="https://www.wtol.com/feeds/syndication/rss/sports/high-school" htmlUrl="" />
-		<outline type="rss" text="" title="" xmlUrl="https://www.wtol.com/feeds/syndication/rss/weather/forecast" htmlUrl="" />
+		<outline type="rss" text="" title="" xmlUrl="https://www.wtol.com/feeds/syndication/rss/news" htmlUrl="https://www.wtol.com/" />
+		<outline type="rss" text="" title="" xmlUrl="https://www.wtol.com/feeds/syndication/rss/news/entertainment-news" htmlUrl="https://www.wtol.com/" />
+		<outline type="rss" text="" title="" xmlUrl="https://www.wtol.com/feeds/syndication/rss/news/local" htmlUrl="https://www.wtol.com/" />
+		<outline type="rss" text="" title="" xmlUrl="https://www.wtol.com/feeds/syndication/rss/news/nation-world" htmlUrl="https://www.wtol.com/" />
+		<outline type="rss" text="" title="" xmlUrl="https://www.wtol.com/feeds/syndication/rss/news/politics" htmlUrl="https://www.wtol.com/" />
+		<outline type="rss" text="" title="" xmlUrl="https://www.wtol.com/feeds/syndication/rss/news/verify" htmlUrl="https://www.wtol.com/" />
+		<outline type="rss" text="" title="" xmlUrl="https://www.wtol.com/feeds/syndication/rss/sports" htmlUrl="https://www.wtol.com/" />
+		<outline type="rss" text="" title="" xmlUrl="https://www.wtol.com/feeds/syndication/rss/sports/high-school" htmlUrl="https://www.wtol.com/" />
+		<outline type="rss" text="" title="" xmlUrl="https://www.wtol.com/feeds/syndication/rss/weather/forecast" htmlUrl="https://www.wtol.com/" />
 	</body>
 </opml>

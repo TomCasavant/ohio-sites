@@ -132,6 +132,17 @@
     "Exact Address": "13515 Yarmouth Drive\nPickerington, Ohio 43147"
   },
   {
+    "title": "Columbus Underground Podcast",
+    "link": "https://anchor.fm/s/117f3e98c/podcast/rss",
+    "description": "",
+    "url": "https://anchor.fm/s/117f3e98c/podcast/rss",
+    "url_type": "rss",
+    "category": "Podcast",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
     "title": "",
     "link": "https://anchor.fm/s/7a9187a8/podcast/rss",
     "description": "",
@@ -261,6 +272,160 @@
     "category": "Business,Food",
     "location": "Columbus, Ohio",
     "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://barnesvillenews.org/",
+    "description": "",
+    "url": "https://barnesvillenews.org/",
+    "url_type": "url",
+    "category": "News",
+    "location": "Barnesville, Ohio",
+    "alt_location": "Southeast Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://barnesvillenews.org/",
+    "description": "",
+    "url": "https://barnesvillenews.org/atom",
+    "url_type": "rss",
+    "category": "News",
+    "location": "Barnesville, Ohio",
+    "alt_location": "Southeast Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://barnesvillenews.org/",
+    "description": "",
+    "url": "https://barnesvillenews.org/feed",
+    "url_type": "rss",
+    "category": "News",
+    "location": "Barnesville, Ohio",
+    "alt_location": "Southeast Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://barnesvillenews.org/",
+    "description": "",
+    "url": "https://barnesvillenews.org/rss",
+    "url_type": "rss",
+    "category": "News",
+    "location": "Barnesville, Ohio",
+    "alt_location": "Southeast Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://barnesvillenews.org/",
+    "description": "",
+    "url": "https://barnesvillenews.org/rss.xml",
+    "url_type": "rss",
+    "category": "News",
+    "location": "Barnesville, Ohio",
+    "alt_location": "Southeast Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://barnesvillenews.org/",
+    "description": "",
+    "url": "https://barnesvillenews.org?feed=atom",
+    "url_type": "rss",
+    "category": "News",
+    "location": "Barnesville, Ohio",
+    "alt_location": "Southeast Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://barnesvillenews.org/",
+    "description": "",
+    "url": "https://barnesvillenews.org?feed=rss",
+    "url_type": "rss",
+    "category": "News",
+    "location": "Barnesville, Ohio",
+    "alt_location": "Southeast Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://barnesvilleohio.com/",
+    "description": "",
+    "url": "https://barnesvilleohio.com/",
+    "url_type": "url",
+    "category": "Government",
+    "location": "Barnesville, Ohio",
+    "alt_location": "Southeast Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://barnesvilleohio.com/",
+    "description": "",
+    "url": "https://barnesvilleohio.com/comments/feed/",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Barnesville, Ohio",
+    "alt_location": "Southeast Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://barnesvilleohio.com/",
+    "description": "",
+    "url": "https://barnesvilleohio.com/feed/",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Barnesville, Ohio",
+    "alt_location": "Southeast Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://barnesvillepumpkinfestival.com/",
+    "description": "",
+    "url": "https://barnesvillepumpkinfestival.com/",
+    "url_type": "url",
+    "category": "Events",
+    "location": "Barnesville, Ohio",
+    "alt_location": "Southeast Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://bataviatownship.org/",
+    "description": "",
+    "url": "https://bataviatownship.org/",
+    "url_type": "url",
+    "category": "Government",
+    "location": "Batavia Township, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://bataviatownship.org/",
+    "description": "",
+    "url": "https://bataviatownship.org/comments/feed/",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Batavia Township, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://bataviatownship.org/",
+    "description": "",
+    "url": "https://bataviatownship.org/feed/",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Batavia Township, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -1734,7 +1899,7 @@
     "url_type": "url",
     "category": "Zoo",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -1757,6 +1922,72 @@
     "category": "Tourism",
     "location": "Columbus, Ohio",
     "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://clermont.osu.edu/",
+    "description": "",
+    "url": "https://clermont.osu.edu/",
+    "url_type": "url",
+    "category": "University",
+    "location": "Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://clermont.osu.edu/",
+    "description": "",
+    "url": "https://clermont.osu.edu/rss.xml",
+    "url_type": "rss",
+    "category": "University",
+    "location": "Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://clermontcountyohio.biz/",
+    "description": "",
+    "url": "https://clermontcountyohio.biz/",
+    "url_type": "url",
+    "category": "",
+    "location": "Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://clermontcountyohio.gov/",
+    "description": "",
+    "url": "https://clermontcountyohio.gov/",
+    "url_type": "url",
+    "category": "Government",
+    "location": "Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://clermontpublicassistance.org/",
+    "description": "",
+    "url": "https://clermontpublicassistance.org/",
+    "url_type": "url",
+    "category": "Government",
+    "location": "Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://clermontsheriff.org/",
+    "description": "",
+    "url": "https://clermontsheriff.org/",
+    "url_type": "url",
+    "category": "Government",
+    "location": "Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -4785,6 +5016,50 @@
     "Exact Address": ""
   },
   {
+    "title": "",
+    "link": "https://www.columbusncc.org/",
+    "description": "",
+    "url": "https://columbuseventsguide.com/",
+    "url_type": "url",
+    "category": "Events",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://columbuseventsguide.com/",
+    "description": "",
+    "url": "https://columbuseventsguide.com/events/photo/?shortcode=e89a5463&ical=1",
+    "url_type": "ical",
+    "category": "Events",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://columbuseventsguide.com/",
+    "description": "",
+    "url": "https://columbuseventsguide.com/feed/",
+    "url_type": "rss",
+    "category": "Events",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://columbuseventsguide.com/",
+    "description": "",
+    "url": "https://columbuseventsguide.com/feed/communityeventsfeed",
+    "url_type": "rss",
+    "category": "Events",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
     "title": "Fiery Foods Fest",
     "link": "https://columbusfieryfoods.com/",
     "description": "",
@@ -4879,6 +5154,39 @@
     "url": "https://columbusgreekfestival.com/feed",
     "url_type": "rss",
     "category": "Events,Festival",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://columbuslandmarks.org/",
+    "description": "",
+    "url": "https://columbuslandmarks.org/",
+    "url_type": "url",
+    "category": "",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://columbuslandmarks.org/",
+    "description": "",
+    "url": "https://columbuslandmarks.org/comments/feed/",
+    "url_type": "rss",
+    "category": "",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://columbuslandmarks.org/",
+    "description": "",
+    "url": "https://columbuslandmarks.org/feed/",
+    "url_type": "rss",
+    "category": "",
     "location": "Columbus, Ohio",
     "alt_location": "Central Ohio",
     "Exact Address": ""
@@ -5170,6 +5478,39 @@
     "Exact Address": ""
   },
   {
+    "title": "",
+    "link": "https://crpdgolf.com/",
+    "description": "",
+    "url": "https://crpdgolf.com/",
+    "url_type": "url",
+    "category": "",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://crpdgolf.com/",
+    "description": "",
+    "url": "https://crpdgolf.com/comments/feed/",
+    "url_type": "rss",
+    "category": "",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://crpdgolf.com/",
+    "description": "",
+    "url": "https://crpdgolf.com/feed/",
+    "url_type": "rss",
+    "category": "",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
     "title": "Your Columbus Urban League -- trusted & community driven Columbus Urban League",
     "link": "https://cul.org/",
     "description": "Your Columbus Urban League advocates for access and opportunity for all as a trusted, respected community resource since 1918.",
@@ -5222,6 +5563,17 @@
     "category": "News",
     "location": "Columbus, Ohio",
     "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://discoverclermont.com/",
+    "description": "",
+    "url": "https://discoverclermont.com/",
+    "url_type": "url",
+    "category": "Tourist",
+    "location": "Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -5468,6 +5820,17 @@
   },
   {
     "title": "",
+    "link": "https://eatplaycbus.com",
+    "description": "",
+    "url": "https://eatplaycbus.com/comments/feed/",
+    "url_type": "rss",
+    "category": "",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
     "link": "https://eatplaycbus.com/",
     "description": "",
     "url": "https://eatplaycbus.com/feed/",
@@ -5485,7 +5848,7 @@
     "url_type": "rss",
     "category": "Government",
     "location": "",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -5542,6 +5905,28 @@
     "location": "Grandview, Columbus, Ohio",
     "alt_location": "Central Ohio",
     "Exact Address": "1666 W 1st Ave, Columbus, OH 43212"
+  },
+  {
+    "title": "",
+    "link": "https://www.columbuslibrary.org/",
+    "description": "",
+    "url": "https://events.columbuslibrary.org/feeds?data=eyJmZWVkVHlwZSI6ImljYWwiLCJmaWx0ZXJzIjp7ImxvY2F0aW9uIjpbImFsbCJdLCJhZ2VzIjpbImFsbCJdLCJ0eXBlcyI6WyJhbGwiXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0=",
+    "url_type": "ical",
+    "category": "Events,Library",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.columbuslibrary.org/",
+    "description": "",
+    "url": "https://events.columbuslibrary.org/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiYWxsIl0sImFnZXMiOlsiYWxsIl0sInR5cGVzIjpbImFsbCJdLCJ0YWdzIjpbXSwidGVybSI6IiIsImRheXMiOjF9fQ==",
+    "url_type": "rss",
+    "category": "Events,Library",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
   },
   {
     "title": "HTH Farm Market - Farm Market - Columbus, Ohio",
@@ -5606,7 +5991,7 @@
     "url_type": "rss",
     "category": "News",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -5617,7 +6002,7 @@
     "url_type": "rss",
     "category": "News",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -5628,7 +6013,7 @@
     "url_type": "rss",
     "category": "News",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -5639,7 +6024,7 @@
     "url_type": "rss",
     "category": "News",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -5661,7 +6046,7 @@
     "url_type": "rss",
     "category": "News",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -5941,6 +6326,17 @@
   },
   {
     "title": "",
+    "link": "https://franklintownshipoh.org/",
+    "description": "",
+    "url": "https://franklintownshipoh.org/",
+    "url_type": "url",
+    "category": "Government",
+    "location": "Franklin Township, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
     "link": "https://fredericktownohio.net/",
     "description": "",
     "url": "https://fredericktownohio.net/",
@@ -6061,6 +6457,39 @@
     "Exact Address": ""
   },
   {
+    "title": "",
+    "link": "http://goshen-oh.gov",
+    "description": "",
+    "url": "http://goshen-oh.gov",
+    "url_type": "url",
+    "category": "Government",
+    "location": "Goshen, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "http://goshen-oh.gov",
+    "description": "",
+    "url": "https://goshen-oh.gov/comments/feed/",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Goshen, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "http://goshen-oh.gov",
+    "description": "",
+    "url": "https://goshen-oh.gov/feed/",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Goshen, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
     "title": "Home Page | Locally-owned, independently minded, carefully curated neighborhood bookstore",
     "link": "",
     "description": "",
@@ -6165,7 +6594,7 @@
     "description": "",
     "url": "https://helensasian.com/",
     "url_type": "url",
-    "category": "Business, Food",
+    "category": "Business,Food",
     "location": "Columbus, Ohio",
     "alt_location": "Central Ohio",
     "Exact Address": ""
@@ -6289,6 +6718,28 @@
     "category": "News",
     "location": "Columbus, Ohio",
     "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://hopewellearthworks.org/",
+    "description": "",
+    "url": "https://hopewellearthworks.org/",
+    "url_type": "url",
+    "category": "History,Park",
+    "location": "",
+    "alt_location": "Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://hopewellearthworks.org/",
+    "description": "",
+    "url": "https://hopewellearthworks.org/events/feed/",
+    "url_type": "rss",
+    "category": "History,Park",
+    "location": "",
+    "alt_location": "Ohio",
     "Exact Address": ""
   },
   {
@@ -6567,6 +7018,17 @@
     "Exact Address": "9851 Morse Rd. SW, Pataskala, OH 43062"
   },
   {
+    "title": "",
+    "link": "https://maennerchor.com/content.aspx?page_id=0&club_id=13880",
+    "description": "",
+    "url": "https://maennerchor.com/content.aspx?page_id=0&club_id=13880",
+    "url_type": "url",
+    "category": "Choir",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
     "title": "Marcellas | Welcome to Marcella's Ristorante | Columbus, Ohio",
     "link": "https://marcellasrestaurant.com/",
     "description": "Marcella\u00e2\u20ac\u2122s Restaurant is a bustling burst of Italian flavor in Columbus, Ohio- perfect for sharing a meal, or for a late night snack.",
@@ -6652,6 +7114,17 @@
     "category": "Social",
     "location": "Columbus, Ohio",
     "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://monroetwp-oh.gov/",
+    "description": "",
+    "url": "https://monroetwp-oh.gov/",
+    "url_type": "url",
+    "category": "Government",
+    "location": "Monroe Township, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -7316,6 +7789,39 @@
   },
   {
     "title": "",
+    "link": "https://ohiobrewingcolumbus.com/",
+    "description": "",
+    "url": "https://ohiobrewingcolumbus.com/",
+    "url_type": "url",
+    "category": "Brewery",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://ohiobrewingcolumbus.com/",
+    "description": "",
+    "url": "https://ohiobrewingcolumbus.com/comments/feed/",
+    "url_type": "rss",
+    "category": "Brewery",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://ohiobrewingcolumbus.com/",
+    "description": "",
+    "url": "https://ohiobrewingcolumbus.com/feed/",
+    "url_type": "rss",
+    "category": "Brewery",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
     "link": "",
     "description": "",
     "url": "https://ohiobrewweek.com/",
@@ -7334,6 +7840,28 @@
     "category": "",
     "location": "Athens, Ohio",
     "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://ohiocapitaljournal.com/",
+    "description": "",
+    "url": "https://ohiocapitaljournal.com/",
+    "url_type": "url",
+    "category": "News",
+    "location": "",
+    "alt_location": "Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://ohiocapitaljournal.com/",
+    "description": "",
+    "url": "https://ohiocapitaljournal.com/feed/localFeed/",
+    "url_type": "rss",
+    "category": "News",
+    "location": "",
+    "alt_location": "Ohio",
     "Exact Address": ""
   },
   {
@@ -7359,6 +7887,17 @@
     "Exact Address": "2210 OH-245, West Liberty, OH 43357"
   },
   {
+    "title": "",
+    "link": "https://ohiochannel.org/",
+    "description": "",
+    "url": "https://ohiochannel.org/",
+    "url_type": "url",
+    "category": "",
+    "location": "",
+    "alt_location": "Ohio",
+    "Exact Address": ""
+  },
+  {
     "title": "Ohio Coffee Trail",
     "link": "",
     "description": "The Ohio Coffee Trail is a celebration of Ohio's thriving coffee culture, showcasing a carefully curated selection of coffee shops, each offering its unique flavor and character.",
@@ -7377,6 +7916,28 @@
     "url_type": "rss",
     "category": "",
     "location": "Ohio",
+    "alt_location": "Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://ohiocoopliving.com/",
+    "description": "",
+    "url": "https://ohiocoopliving.com/",
+    "url_type": "url",
+    "category": "",
+    "location": "",
+    "alt_location": "Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://ohiocoopliving.com/",
+    "description": "",
+    "url": "https://ohiocoopliving.com/rss.xml",
+    "url_type": "rss",
+    "category": "",
+    "location": "",
     "alt_location": "Ohio",
     "Exact Address": ""
   },
@@ -7401,6 +7962,149 @@
     "location": "Columbus, Ohio",
     "alt_location": "Central Ohio",
     "Exact Address": "1665 W 5th Ave, Columbus, OH 43212"
+  },
+  {
+    "title": "",
+    "link": "https://ohiocraftbeer.org/",
+    "description": "",
+    "url": "https://ohiocraftbeer.org/",
+    "url_type": "url",
+    "category": "Brewery",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://ohiocraftbeer.org/",
+    "description": "",
+    "url": "https://ohiocraftbeer.org/announcements/atom",
+    "url_type": "rss",
+    "category": "Brewery",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://ohiocraftbeer.org/",
+    "description": "",
+    "url": "https://ohiocraftbeer.org/articles/atom",
+    "url_type": "rss",
+    "category": "Brewery",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://ohiocraftbeer.org/",
+    "description": "",
+    "url": "https://ohiocraftbeer.org/atom",
+    "url_type": "rss",
+    "category": "Brewery",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://ohiocraftbeer.org/",
+    "description": "",
+    "url": "https://ohiocraftbeer.org/blog/atom",
+    "url_type": "rss",
+    "category": "Brewery",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://ohiocraftbeer.org/",
+    "description": "",
+    "url": "https://ohiocraftbeer.org/feed",
+    "url_type": "rss",
+    "category": "Brewery",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://ohiocraftbeer.org/",
+    "description": "",
+    "url": "https://ohiocraftbeer.org/news/atom",
+    "url_type": "rss",
+    "category": "Brewery",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://ohiocraftbeer.org/",
+    "description": "",
+    "url": "https://ohiocraftbeer.org/posts/atom",
+    "url_type": "rss",
+    "category": "Brewery",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://ohiocraftbeer.org/",
+    "description": "",
+    "url": "https://ohiocraftbeer.org/release-notes/atom",
+    "url_type": "rss",
+    "category": "Brewery",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://ohiocraftbeer.org/",
+    "description": "",
+    "url": "https://ohiocraftbeer.org/rss",
+    "url_type": "rss",
+    "category": "Brewery",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://ohiocraftbeer.org/",
+    "description": "",
+    "url": "https://ohiocraftbeer.org/stories/atom",
+    "url_type": "rss",
+    "category": "Brewery",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://ohiocraftbeer.org/",
+    "description": "",
+    "url": "https://ohiocraftbeer.org?feed=atom",
+    "url_type": "rss",
+    "category": "Brewery",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://ohiocraftbeer.org/",
+    "description": "",
+    "url": "https://ohiocraftbeer.org?feed=rss",
+    "url_type": "rss",
+    "category": "Brewery",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
   },
   {
     "title": "Events Calendar",
@@ -7564,7 +8268,7 @@
     "url_type": "url",
     "category": "",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -7575,7 +8279,7 @@
     "url_type": "rss",
     "category": "",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -7586,7 +8290,7 @@
     "url_type": "rss",
     "category": "",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -7785,6 +8489,39 @@
     "category": "",
     "location": "Pickerington, Ohio",
     "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://piercetownship.org/",
+    "description": "",
+    "url": "https://piercetownship.org/",
+    "url_type": "url",
+    "category": "Government",
+    "location": "Pierce Township, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://piercetownship.org/",
+    "description": "",
+    "url": "https://piercetownship.org/comments/feed/",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Pierce Township, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://piercetownship.org/",
+    "description": "",
+    "url": "https://piercetownship.org/feed/",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Pierce Township, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -12529,6 +13266,17 @@
     "Exact Address": ""
   },
   {
+    "title": "",
+    "link": "https://toledoregion.com/",
+    "description": "",
+    "url": "https://toledoregion.com/",
+    "url_type": "url",
+    "category": "Government",
+    "location": "Toledo, Ohio",
+    "alt_location": "Northwest Ohio",
+    "Exact Address": ""
+  },
+  {
     "title": "Golf, Party Venue, Sports Bar & Restaurant | Topgolf Columbus",
     "link": "https://topgolf.com/us/columbus/",
     "description": "",
@@ -12743,7 +13491,7 @@
     "description": "",
     "url": "https://utrockets.com/rss?path=baseball",
     "url_type": "rss",
-    "category": "University, Sports",
+    "category": "Sports,University",
     "location": "Toledo, Ohio",
     "alt_location": "Northwest Ohio",
     "Exact Address": ""
@@ -12754,7 +13502,7 @@
     "description": "",
     "url": "https://utrockets.com/rss?path=football",
     "url_type": "rss",
-    "category": "University, Sports",
+    "category": "Sports,University",
     "location": "Toledo, Ohio",
     "alt_location": "Northwest Ohio",
     "Exact Address": ""
@@ -12765,7 +13513,7 @@
     "description": "",
     "url": "https://utrockets.com/rss?path=general",
     "url_type": "rss",
-    "category": "University, Sports",
+    "category": "Sports,University",
     "location": "Toledo, Ohio",
     "alt_location": "Northwest Ohio",
     "Exact Address": ""
@@ -12776,7 +13524,7 @@
     "description": "",
     "url": "https://utrockets.com/rss?path=mbball",
     "url_type": "rss",
-    "category": "University, Sports",
+    "category": "Sports,University",
     "location": "Toledo, Ohio",
     "alt_location": "Northwest Ohio",
     "Exact Address": ""
@@ -12787,7 +13535,7 @@
     "description": "",
     "url": "https://utrockets.com/rss?path=mcross",
     "url_type": "rss",
-    "category": "University, Sports",
+    "category": "Sports,University",
     "location": "Toledo, Ohio",
     "alt_location": "Northwest Ohio",
     "Exact Address": ""
@@ -12798,7 +13546,7 @@
     "description": "",
     "url": "https://utrockets.com/rss?path=mgolf",
     "url_type": "rss",
-    "category": "University, Sports",
+    "category": "Sports,University",
     "location": "Toledo, Ohio",
     "alt_location": "Northwest Ohio",
     "Exact Address": ""
@@ -12809,7 +13557,7 @@
     "description": "",
     "url": "https://utrockets.com/rss?path=mten",
     "url_type": "rss",
-    "category": "University, Sports",
+    "category": "Sports,University",
     "location": "Toledo, Ohio",
     "alt_location": "Northwest Ohio",
     "Exact Address": ""
@@ -12820,7 +13568,7 @@
     "description": "",
     "url": "https://utrockets.com/rss?path=softball",
     "url_type": "rss",
-    "category": "University, Sports",
+    "category": "Sports,University",
     "location": "Toledo, Ohio",
     "alt_location": "Northwest Ohio",
     "Exact Address": ""
@@ -12831,7 +13579,7 @@
     "description": "",
     "url": "https://utrockets.com/rss?path=wbball",
     "url_type": "rss",
-    "category": "University, Sports",
+    "category": "Sports,University",
     "location": "Toledo, Ohio",
     "alt_location": "Northwest Ohio",
     "Exact Address": ""
@@ -12842,7 +13590,7 @@
     "description": "",
     "url": "https://utrockets.com/rss?path=wcross",
     "url_type": "rss",
-    "category": "University, Sports",
+    "category": "Sports,University",
     "location": "Toledo, Ohio",
     "alt_location": "Northwest Ohio",
     "Exact Address": ""
@@ -12853,7 +13601,7 @@
     "description": "",
     "url": "https://utrockets.com/rss?path=wgolf",
     "url_type": "rss",
-    "category": "University, Sports",
+    "category": "Sports,University",
     "location": "Toledo, Ohio",
     "alt_location": "Northwest Ohio",
     "Exact Address": ""
@@ -12864,7 +13612,7 @@
     "description": "",
     "url": "https://utrockets.com/rss?path=wsoc",
     "url_type": "rss",
-    "category": "University, Sports",
+    "category": "Sports,University",
     "location": "Toledo, Ohio",
     "alt_location": "Northwest Ohio",
     "Exact Address": ""
@@ -12875,7 +13623,7 @@
     "description": "",
     "url": "https://utrockets.com/rss?path=wswim",
     "url_type": "rss",
-    "category": "University, Sports",
+    "category": "Sports,University",
     "location": "Toledo, Ohio",
     "alt_location": "Northwest Ohio",
     "Exact Address": ""
@@ -12886,7 +13634,7 @@
     "description": "",
     "url": "https://utrockets.com/rss?path=wten",
     "url_type": "rss",
-    "category": "University, Sports",
+    "category": "Sports,University",
     "location": "Toledo, Ohio",
     "alt_location": "Northwest Ohio",
     "Exact Address": ""
@@ -12897,7 +13645,7 @@
     "description": "",
     "url": "https://utrockets.com/rss?path=wtrack",
     "url_type": "rss",
-    "category": "University, Sports",
+    "category": "Sports,University",
     "location": "Toledo, Ohio",
     "alt_location": "Northwest Ohio",
     "Exact Address": ""
@@ -12908,7 +13656,7 @@
     "description": "",
     "url": "https://utrockets.com/rss?path=wvball",
     "url_type": "rss",
-    "category": "University, Sports",
+    "category": "Sports,University",
     "location": "Toledo, Ohio",
     "alt_location": "Northwest Ohio",
     "Exact Address": ""
@@ -13069,6 +13817,39 @@
   },
   {
     "title": "",
+    "link": "https://wayne-township.org/",
+    "description": "",
+    "url": "https://wayne-township.org/",
+    "url_type": "url",
+    "category": "Government",
+    "location": "Wayne Township, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://wayne-township.org/",
+    "description": "",
+    "url": "https://wayne-township.org/comments/feed/",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Wayne Township, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://wayne-township.org/",
+    "description": "",
+    "url": "https://wayne-township.org/feed/",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Wayne Township, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
     "link": "",
     "description": "",
     "url": "webcal://www.oacvb.org/wp/?post_type=tribe_events&tribe-bar-date=2026-07-09&ical=1&eventDisplay=list",
@@ -13131,6 +13912,39 @@
     "category": "",
     "location": "Columbus, Ohio",
     "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://williamsburgtownship.org/",
+    "description": "",
+    "url": "https://williamsburgtownship.org/",
+    "url_type": "url",
+    "category": "Government",
+    "location": "Williamsburg Township, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://williamsburgtownship.org/",
+    "description": "",
+    "url": "https://williamsburgtownship.org/events/month/?ical=1",
+    "url_type": "ical",
+    "category": "Government",
+    "location": "Williamsburg Township, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://williamsburgtownship.org/",
+    "description": "",
+    "url": "https://williamsburgtownship.org/feed/",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Williamsburg Township, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -13354,6 +14168,17 @@
     "Exact Address": ""
   },
   {
+    "title": "",
+    "link": "https://www.barnesvilleohiochamber.com/",
+    "description": "",
+    "url": "https://www.barnesvilleohiochamber.com/",
+    "url_type": "url",
+    "category": "Government",
+    "location": "Barnesville, Ohio",
+    "alt_location": "Southeast Ohio",
+    "Exact Address": ""
+  },
+  {
     "title": "Home - Bexley Public Library",
     "link": "https://www.bexleylibrary.org/",
     "description": "",
@@ -13405,7 +14230,7 @@
     "url_type": "url",
     "category": "",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -13416,7 +14241,7 @@
     "url_type": "rss",
     "category": "",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -13491,7 +14316,7 @@
     "description": "",
     "url": "https://www.cantonart.org/rss.xml",
     "url_type": "rss",
-    "category": "Art, Museum",
+    "category": "Art,Museum",
     "location": "Canton, Ohio",
     "alt_location": "Northeast Ohio",
     "Exact Address": ""
@@ -13527,6 +14352,17 @@
     "category": "",
     "location": "Columbus, Ohio",
     "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "http://www.cctownship.org/",
+    "description": "",
+    "url": "http://www.cctownship.org/",
+    "url_type": "url",
+    "category": "Government",
+    "location": "Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -13614,7 +14450,7 @@
     "url_type": "url",
     "category": "",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -13636,6 +14472,17 @@
     "url_type": "rss",
     "category": "Theater",
     "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.circlevilletwp.com/",
+    "description": "",
+    "url": "https://www.circlevilletwp.com/",
+    "url_type": "url",
+    "category": "Government",
+    "location": "Circleville Township, Ohio",
     "alt_location": "Central Ohio",
     "Exact Address": ""
   },
@@ -13824,6 +14671,171 @@
     "category": "News,Tourism",
     "location": "Westerville, Ohio",
     "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.clermontauditor.org/",
+    "description": "",
+    "url": "https://www.clermontauditor.org/",
+    "url_type": "url",
+    "category": "Government",
+    "location": "Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.clermontauditor.org/",
+    "description": "",
+    "url": "https://www.clermontauditor.org/atom",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.clermontauditor.org/",
+    "description": "",
+    "url": "https://www.clermontauditor.org/feed",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.clermontauditor.org/",
+    "description": "",
+    "url": "https://www.clermontauditor.org/rss",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.clermontauditor.org/",
+    "description": "",
+    "url": "https://www.clermontauditor.org?feed=atom",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.clermontauditor.org/",
+    "description": "",
+    "url": "https://www.clermontauditor.org?feed=rss",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.clermontchamber.com/",
+    "description": "",
+    "url": "https://www.clermontchamber.com/",
+    "url_type": "url",
+    "category": "Government",
+    "location": "Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.clermontchamber.com/",
+    "description": "",
+    "url": "https://www.clermontchamber.com/comments/feed/",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.clermontchamber.com/",
+    "description": "",
+    "url": "https://www.clermontchamber.com/feed/",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.clermontclerk.org/",
+    "description": "",
+    "url": "https://www.clermontclerk.org/",
+    "url_type": "url",
+    "category": "Government",
+    "location": "Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.clermontcountyfair.com/",
+    "description": "",
+    "url": "https://www.clermontcountyfair.com/",
+    "url_type": "url",
+    "category": "Events,Fair,Festival,Government",
+    "location": "Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.clermontparks.org/",
+    "description": "",
+    "url": "https://www.clermontparks.org/",
+    "url_type": "url",
+    "category": "Government,Parks",
+    "location": "Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.clermontsun.com/",
+    "description": "",
+    "url": "https://www.clermontsun.com/",
+    "url_type": "url",
+    "category": "News",
+    "location": "Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.clermontsun.com/",
+    "description": "",
+    "url": "https://www.clermontsun.com/comments/feed",
+    "url_type": "rss",
+    "category": "News",
+    "location": "Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.clermontsun.com/",
+    "description": "",
+    "url": "https://www.clermontsun.com/feed",
+    "url_type": "rss",
+    "category": "News",
+    "location": "Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -14157,6 +15169,17 @@
     "Exact Address": ""
   },
   {
+    "title": "",
+    "link": "https://www.columbuslibrary.org/",
+    "description": "",
+    "url": "https://www.columbuslibrary.org/comments/feed/",
+    "url_type": "rss",
+    "category": "Library",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
     "title": "Columbus Metropolitan Library",
     "link": "https://www.columbuslibrary.org/",
     "description": "Columbus Metropolitan Library",
@@ -14267,6 +15290,28 @@
     "Exact Address": ""
   },
   {
+    "title": "",
+    "link": "https://www.columbusncc.org/",
+    "description": "",
+    "url": "https://www.columbusncc.org/",
+    "url_type": "url",
+    "category": "",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.columbusncc.org/",
+    "description": "",
+    "url": "https://www.columbusncc.org/comments/feed/",
+    "url_type": "rss",
+    "category": "",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
     "title": "Columbus Northland Community Council",
     "link": "https://www.columbusncc.org/",
     "description": "Community Council for Northland Area, generally north of Morse Road, south of Westerville, west of New Albany, and east of the I-71 railroad tracks.",
@@ -14330,6 +15375,17 @@
     "category": "Events,Festival",
     "location": "Columbus, Ohio",
     "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.connectclermont.org/",
+    "description": "",
+    "url": "https://www.connectclermont.org/",
+    "url_type": "url",
+    "category": "",
+    "location": "Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -14582,7 +15638,7 @@
     "url_type": "rss",
     "category": "University",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -14652,12 +15708,78 @@
     "Exact Address": ""
   },
   {
+    "title": "",
+    "link": "https://www.findlay.edu/",
+    "description": "",
+    "url": "https://www.findlay.edu/",
+    "url_type": "url",
+    "category": "University",
+    "location": "Findlay, Ohio",
+    "alt_location": "Northwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.findlay.edu/",
+    "description": "",
+    "url": "https://www.findlay.edu/feed/",
+    "url_type": "rss",
+    "category": "University",
+    "location": "Findlay, Ohio",
+    "alt_location": "Northwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.findlayhancockchamber.com/",
+    "description": "",
+    "url": "https://www.findlayhancockchamber.com/",
+    "url_type": "url",
+    "category": "Government",
+    "location": "Findlay, Ohio",
+    "alt_location": "Northwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.findlayhancockchamber.com/",
+    "description": "",
+    "url": "https://www.findlayhancockchamber.com/comments/feed/",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Findlay, Ohio",
+    "alt_location": "Northwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.findlayhancockchamber.com/",
+    "description": "",
+    "url": "https://www.findlayhancockchamber.com/feed/",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Findlay, Ohio",
+    "alt_location": "Northwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.findlayohio.gov/",
+    "description": "",
+    "url": "https://www.findlayohio.gov/",
+    "url_type": "url",
+    "category": "Government",
+    "location": "Findlay, Ohio",
+    "alt_location": "Northwest Ohio",
+    "Exact Address": ""
+  },
+  {
     "title": "Florin Coffee",
     "link": "",
     "description": "Florin Coffee is a local coffee roaster in Columbus, Ohio that helps you fully enjoy every coffee break by crafting coffees that are simple and delicious. Order online or try a cup at our cafe.",
     "url": "https://www.florincoffee.com/",
     "url_type": "url",
-    "category": "Business, Food, Coffee",
+    "category": "Business,Coffee,Food",
     "location": "Columbus, Ohio",
     "alt_location": "Central Ohio",
     "Exact Address": ""
@@ -15185,7 +16307,7 @@
     "description": "Gallery Art Center Custom Framing Center",
     "url": "https://www.galleryartcenter.com/",
     "url_type": "url",
-    "category": "Business, Art",
+    "category": "Art,Business",
     "location": "Columbus, Ohio",
     "alt_location": "Central Ohio",
     "Exact Address": ""
@@ -15224,6 +16346,39 @@
     "Exact Address": ""
   },
   {
+    "title": "",
+    "link": "https://www.goodwillcolumbus.org/",
+    "description": "",
+    "url": "https://www.goodwillcolumbus.org/",
+    "url_type": "url",
+    "category": "",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.goodwillcolumbus.org/",
+    "description": "",
+    "url": "https://www.goodwillcolumbus.org/feed/",
+    "url_type": "rss",
+    "category": "",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.goodwillcolumbus.org/",
+    "description": "",
+    "url": "https://www.goodwillcolumbus.org/home/feed/",
+    "url_type": "rss",
+    "category": "",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
     "title": "Ice Wine Festival - Grand River Cellars Winery & Restaurant",
     "link": "",
     "description": "",
@@ -15257,6 +16412,17 @@
     "Exact Address": ""
   },
   {
+    "title": "",
+    "link": "https://www.grandviewhop.com/",
+    "description": "",
+    "url": "https://www.grandviewhop.com/",
+    "url_type": "url",
+    "category": "Brewery",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
     "title": "Grandview",
     "link": "https://www.grandviewtheater.com/",
     "description": "Check showtimes and buy tickets at your local theater",
@@ -15264,6 +16430,50 @@
     "url_type": "url",
     "category": "Theater",
     "location": "Grandview Heights, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.greencbus.org/",
+    "description": "",
+    "url": "https://www.greencbus.org/",
+    "url_type": "url",
+    "category": "",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.greencbus.org/",
+    "description": "",
+    "url": "https://www.greencbus.org/news/atom.xml",
+    "url_type": "rss",
+    "category": "",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.greencbus.org/",
+    "description": "",
+    "url": "https://www.greencbus.org/news/rss.xml",
+    "url_type": "rss",
+    "category": "",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.greencbus.org/",
+    "description": "",
+    "url": "https://www.greencbus.org/news?format=rss",
+    "url_type": "rss",
+    "category": "",
+    "location": "Columbus, Ohio",
     "alt_location": "Central Ohio",
     "Exact Address": ""
   },
@@ -15770,7 +16980,7 @@
     "url_type": "rss",
     "category": "Business",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -15781,7 +16991,7 @@
     "url_type": "rss",
     "category": "Business",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -15859,6 +17069,17 @@
     "category": "Events,Festival",
     "location": "Columbus, Ohio",
     "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.jacksontwpclermontoh.gov/",
+    "description": "",
+    "url": "https://www.jacksontwpclermontoh.gov/",
+    "url_type": "url",
+    "category": "Government",
+    "location": "Jackson Township, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -16951,6 +18172,17 @@
     "Exact Address": ""
   },
   {
+    "title": "",
+    "link": "https://www.miamitwpoh.gov/",
+    "description": "",
+    "url": "https://www.miamitwpoh.gov/",
+    "url_type": "url",
+    "category": "Government",
+    "location": "Miami Township, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
     "title": "Columbus Clippers | MiLB.com",
     "link": "https://www.milb.com/columbus",
     "description": "",
@@ -17238,6 +18470,39 @@
   },
   {
     "title": "",
+    "link": "https://www.ohioapples.com/",
+    "description": "",
+    "url": "https://www.ohioapples.com/",
+    "url_type": "url",
+    "category": "",
+    "location": "",
+    "alt_location": "Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.ohioapples.com/",
+    "description": "",
+    "url": "https://www.ohioapples.com/comments/feed/",
+    "url_type": "rss",
+    "category": "",
+    "location": "",
+    "alt_location": "Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.ohioapples.com/",
+    "description": "",
+    "url": "https://www.ohioapples.com/feed/",
+    "url_type": "rss",
+    "category": "",
+    "location": "",
+    "alt_location": "Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
     "link": "",
     "description": "",
     "url": "https://www.ohiobeefexpo.com/",
@@ -17256,6 +18521,116 @@
     "category": "Attraction",
     "location": "Columbus, Ohio",
     "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.ohiogenealogyexpress.com/",
+    "description": "",
+    "url": "https://www.ohiogenealogyexpress.com/",
+    "url_type": "url",
+    "category": "",
+    "location": "",
+    "alt_location": "Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.ohiogenealogyexpress.com/",
+    "description": "",
+    "url": "https://www.ohiogenealogyexpress.com/atom",
+    "url_type": "rss",
+    "category": "",
+    "location": "",
+    "alt_location": "Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.ohiogenealogyexpress.com/",
+    "description": "",
+    "url": "https://www.ohiogenealogyexpress.com/comments/feed/",
+    "url_type": "rss",
+    "category": "",
+    "location": "",
+    "alt_location": "Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.ohiogenealogyexpress.com/",
+    "description": "",
+    "url": "https://www.ohiogenealogyexpress.com/feed",
+    "url_type": "rss",
+    "category": "",
+    "location": "",
+    "alt_location": "Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.ohiogenealogyexpress.com/",
+    "description": "",
+    "url": "https://www.ohiogenealogyexpress.com/rss",
+    "url_type": "rss",
+    "category": "",
+    "location": "",
+    "alt_location": "Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.ohiogenealogyexpress.com/",
+    "description": "",
+    "url": "https://www.ohiogenealogyexpress.com/rss.xml",
+    "url_type": "rss",
+    "category": "",
+    "location": "",
+    "alt_location": "Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.ohiogirltravels.com/",
+    "description": "",
+    "url": "https://www.ohiogirltravels.com/",
+    "url_type": "url",
+    "category": "Blog",
+    "location": "",
+    "alt_location": "Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.ohiogirltravels.com/",
+    "description": "",
+    "url": "https://www.ohiogirltravels.com/comments/feed/",
+    "url_type": "rss",
+    "category": "Blog",
+    "location": "",
+    "alt_location": "Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.ohiogirltravels.com/",
+    "description": "",
+    "url": "https://www.ohiogirltravels.com/feed/",
+    "url_type": "rss",
+    "category": "Blog",
+    "location": "",
+    "alt_location": "Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.ohiogirltravels.com/",
+    "description": "",
+    "url": "https://www.ohiogirltravels.com/web-stories/feed/",
+    "url_type": "rss",
+    "category": "Blog",
+    "location": "",
+    "alt_location": "Ohio",
     "Exact Address": ""
   },
   {
@@ -17326,6 +18701,17 @@
   },
   {
     "title": "",
+    "link": "https://www.ohiosap.org/",
+    "description": "",
+    "url": "https://www.ohiosap.org/",
+    "url_type": "url",
+    "category": "",
+    "location": "",
+    "alt_location": "Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
     "link": "https://www.ohiosos.gov/",
     "description": "",
     "url": "https://www.ohiosos.gov/",
@@ -17385,7 +18771,7 @@
     "description": "",
     "url": "https://www.ohioswissfestival.com/",
     "url_type": "url",
-    "category": "Events, Festival",
+    "category": "Events,Festival",
     "location": "Sugarcreek, Tuscarawas County, Ohio",
     "alt_location": "",
     "Exact Address": ""
@@ -17979,9 +19365,20 @@
     "description": "",
     "url": "https://www.redszone.com/forums/forum.php",
     "url_type": "url",
-    "category": "Social, Forum",
+    "category": "Forum,Social",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.renewcbus.org/",
+    "description": "",
+    "url": "https://www.renewcbus.org/",
+    "url_type": "url",
+    "category": "",
+    "location": "Columbus, Ohio",
+    "alt_location": "Central Ohio",
     "Exact Address": ""
   },
   {
@@ -18098,11 +19495,22 @@
     "title": "",
     "link": "",
     "description": "",
+    "url": "https://www.spreaker.com/show/5619449/episodes/feed",
+    "url_type": "rss",
+    "category": "Podcast",
+    "location": "Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "",
+    "description": "",
     "url": "https://www.springfieldtwp.org/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar",
     "url_type": "ical",
     "category": "Government",
     "location": "Springfield Township, Hamilton County, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -18113,7 +19521,7 @@
     "url_type": "ical",
     "category": "Government",
     "location": "Springfield Township, Hamilton County, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -18124,7 +19532,7 @@
     "url_type": "ical",
     "category": "Government",
     "location": "Springfield Township, Hamilton County, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -18135,7 +19543,7 @@
     "url_type": "ical",
     "category": "Government",
     "location": "Springfield Township, Hamilton County, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -18146,7 +19554,7 @@
     "url_type": "ical",
     "category": "Government",
     "location": "Springfield Township, Hamilton County, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -18157,7 +19565,7 @@
     "url_type": "ical",
     "category": "Government",
     "location": "Springfield Township, Hamilton County, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -18168,7 +19576,7 @@
     "url_type": "ical",
     "category": "Government",
     "location": "Springfield Township, Hamilton County, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -18179,7 +19587,7 @@
     "url_type": "rss",
     "category": "Government",
     "location": "Springfield Township, Hamilton County, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -18190,7 +19598,7 @@
     "url_type": "rss",
     "category": "Government",
     "location": "Springfield Township, Hamilton County, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -18201,7 +19609,7 @@
     "url_type": "rss",
     "category": "Government",
     "location": "Springfield Township, Hamilton County, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -18212,7 +19620,7 @@
     "url_type": "rss",
     "category": "Government",
     "location": "Springfield Township, Hamilton County, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -18223,7 +19631,7 @@
     "url_type": "rss",
     "category": "Government",
     "location": "Springfield Township, Hamilton County, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -18234,7 +19642,7 @@
     "url_type": "rss",
     "category": "Government",
     "location": "Springfield Township, Hamilton County, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -18245,7 +19653,7 @@
     "url_type": "rss",
     "category": "Government",
     "location": "Springfield Township, Hamilton County, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -18256,7 +19664,7 @@
     "url_type": "rss",
     "category": "Government",
     "location": "Springfield Township, Hamilton County, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -18267,7 +19675,7 @@
     "url_type": "rss",
     "category": "Government",
     "location": "Springfield Township, Hamilton County, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -18278,7 +19686,7 @@
     "url_type": "rss",
     "category": "Government",
     "location": "Springfield Township, Hamilton County, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -18289,7 +19697,7 @@
     "url_type": "rss",
     "category": "Government",
     "location": "Springfield Township, Hamilton County, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -18300,7 +19708,7 @@
     "url_type": "rss",
     "category": "Government",
     "location": "Springfield Township, Hamilton County, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -18311,7 +19719,7 @@
     "url_type": "rss",
     "category": "Government",
     "location": "Springfield Township, Hamilton County, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -18322,7 +19730,7 @@
     "url_type": "rss",
     "category": "Government",
     "location": "Springfield Township, Hamilton County, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -18333,7 +19741,7 @@
     "url_type": "rss",
     "category": "Government",
     "location": "Springfield Township, Hamilton County, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -18344,7 +19752,7 @@
     "url_type": "rss",
     "category": "Government",
     "location": "Springfield Township, Hamilton County, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -18355,7 +19763,7 @@
     "url_type": "rss",
     "category": "Government",
     "location": "Springfield Township, Hamilton County, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -18366,7 +19774,7 @@
     "url_type": "rss",
     "category": "Government",
     "location": "Springfield Township, Hamilton County, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -18377,7 +19785,7 @@
     "url_type": "rss",
     "category": "Government",
     "location": "Springfield Township, Hamilton County, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -18388,7 +19796,7 @@
     "url_type": "rss",
     "category": "Government",
     "location": "Springfield Township, Hamilton County, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -18399,7 +19807,7 @@
     "url_type": "rss",
     "category": "Government",
     "location": "Springfield Township, Hamilton County, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -18410,7 +19818,7 @@
     "url_type": "rss",
     "category": "Government",
     "location": "Springfield Township, Hamilton County, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -18421,7 +19829,7 @@
     "url_type": "rss",
     "category": "Government",
     "location": "Springfield Township, Hamilton County, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -18432,7 +19840,7 @@
     "url_type": "rss",
     "category": "Government",
     "location": "Springfield Township, Hamilton County, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -18443,7 +19851,7 @@
     "url_type": "rss",
     "category": "Government",
     "location": "Springfield Township, Hamilton County, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -18454,7 +19862,7 @@
     "url_type": "rss",
     "category": "Government",
     "location": "Springfield Township, Hamilton County, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -18465,7 +19873,18 @@
     "url_type": "rss",
     "category": "Government",
     "location": "Springfield Township, Hamilton County, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.stonelicktwp.org/",
+    "description": "",
+    "url": "https://www.stonelicktwp.org/",
+    "url_type": "url",
+    "category": "Government",
+    "location": "Stonelick Township, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -18606,7 +20025,7 @@
     "description": "Serving coffee, tea, lattes, and pastries with pride in who we are: a queer-owned worker co-op committed to welcoming everyone",
     "url": "https://www.thegalaxycoffee.com/",
     "url_type": "url",
-    "category": "Business, Food, Coffee",
+    "category": "Business,Coffee,Food",
     "location": "Columbus, Ohio",
     "alt_location": "Central Ohio",
     "Exact Address": ""
@@ -19779,6 +21198,248 @@
   },
   {
     "title": "",
+    "link": "https://www.utclermont.gov/",
+    "description": "",
+    "url": "https://www.utclermont.gov/",
+    "url_type": "url",
+    "category": "Government",
+    "location": "Union Township, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.utclermont.gov/",
+    "description": "",
+    "url": "https://www.utclermont.gov/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Administration-101",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Union Township, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.utclermont.gov/",
+    "description": "",
+    "url": "https://www.utclermont.gov/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=All-0",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Union Township, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.utclermont.gov/",
+    "description": "",
+    "url": "https://www.utclermont.gov/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Fire-Department-100",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Union Township, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.utclermont.gov/",
+    "description": "",
+    "url": "https://www.utclermont.gov/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Police-Department-102",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Union Township, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.utclermont.gov/",
+    "description": "",
+    "url": "https://www.utclermont.gov/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Service-Department-103",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Union Township, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.utclermont.gov/",
+    "description": "",
+    "url": "https://www.utclermont.gov/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Union Township, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.utclermont.gov/",
+    "description": "",
+    "url": "https://www.utclermont.gov/RSSFeed.aspx?ModID=1&CID=Home-1",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Union Township, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.utclermont.gov/",
+    "description": "",
+    "url": "https://www.utclermont.gov/RSSFeed.aspx?ModID=51&CID=All-blog.xml",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Union Township, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.utclermont.gov/",
+    "description": "",
+    "url": "https://www.utclermont.gov/RSSFeed.aspx?ModID=53&CID=All-0",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Union Township, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.utclermont.gov/",
+    "description": "",
+    "url": "https://www.utclermont.gov/RSSFeed.aspx?ModID=58&CID=All-calendar.xml",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Union Township, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.utclermont.gov/",
+    "description": "",
+    "url": "https://www.utclermont.gov/RSSFeed.aspx?ModID=58&CID=Main-Calendar-14",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Union Township, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.utclermont.gov/",
+    "description": "",
+    "url": "https://www.utclermont.gov/RSSFeed.aspx?ModID=63&CID=All-0",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Union Township, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.utclermont.gov/",
+    "description": "",
+    "url": "https://www.utclermont.gov/RSSFeed.aspx?ModID=63&CID=CANCELLATION-5",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Union Township, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.utclermont.gov/",
+    "description": "",
+    "url": "https://www.utclermont.gov/RSSFeed.aspx?ModID=63&CID=General-Alert-Meeting-Advisory-6",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Union Township, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.utclermont.gov/",
+    "description": "",
+    "url": "https://www.utclermont.gov/RSSFeed.aspx?ModID=65&CID=All-0",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Union Township, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.utclermont.gov/",
+    "description": "",
+    "url": "https://www.utclermont.gov/RSSFeed.aspx?ModID=65&CID=Board-of-Trustees-2",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Union Township, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.utclermont.gov/",
+    "description": "",
+    "url": "https://www.utclermont.gov/RSSFeed.aspx?ModID=65&CID=Board-of-Zoning-Appeals-5",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Union Township, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.utclermont.gov/",
+    "description": "",
+    "url": "https://www.utclermont.gov/RSSFeed.aspx?ModID=65&CID=Parks-Recreation-Committee-3",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Union Township, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.utclermont.gov/",
+    "description": "",
+    "url": "https://www.utclermont.gov/RSSFeed.aspx?ModID=65&CID=Union-Township-CIC-4",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Union Township, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.utclermont.gov/",
+    "description": "",
+    "url": "https://www.utclermont.gov/RSSFeed.aspx?ModID=65&CID=Zoning-Commission-6",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Union Township, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.utclermont.gov/",
+    "description": "",
+    "url": "https://www.utclermont.gov/RSSFeed.aspx?ModID=76&CID=All-0",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Union Township, Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
     "link": "https://www.uticaohio.gov/",
     "description": "",
     "url": "https://www.uticaohio.gov/",
@@ -19796,7 +21457,7 @@
     "url_type": "url",
     "category": "",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -19807,7 +21468,7 @@
     "url_type": "rss",
     "category": "",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -19818,7 +21479,7 @@
     "url_type": "rss",
     "category": "",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -19884,7 +21545,7 @@
     "url_type": "rss",
     "category": "News",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -19895,7 +21556,7 @@
     "url_type": "rss",
     "category": "News",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -19906,7 +21567,7 @@
     "url_type": "rss",
     "category": "News",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -19917,7 +21578,7 @@
     "url_type": "rss",
     "category": "News",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -19928,7 +21589,7 @@
     "url_type": "rss",
     "category": "News",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -19939,7 +21600,7 @@
     "url_type": "rss",
     "category": "News",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -19950,7 +21611,7 @@
     "url_type": "rss",
     "category": "News",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -19961,7 +21622,7 @@
     "url_type": "rss",
     "category": "News",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -19972,7 +21633,7 @@
     "url_type": "rss",
     "category": "News",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -19983,7 +21644,7 @@
     "url_type": "rss",
     "category": "News",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -19994,7 +21655,7 @@
     "url_type": "rss",
     "category": "News",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -20005,7 +21666,7 @@
     "url_type": "rss",
     "category": "News",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -20016,7 +21677,7 @@
     "url_type": "rss",
     "category": "News",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -20027,7 +21688,7 @@
     "url_type": "rss",
     "category": "News",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -20038,7 +21699,7 @@
     "url_type": "rss",
     "category": "News",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -20049,7 +21710,7 @@
     "url_type": "rss",
     "category": "News",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -20060,7 +21721,7 @@
     "url_type": "rss",
     "category": "News",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -20071,7 +21732,7 @@
     "url_type": "rss",
     "category": "News",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -20082,7 +21743,7 @@
     "url_type": "rss",
     "category": "News",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -20093,7 +21754,7 @@
     "url_type": "rss",
     "category": "News",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -20104,7 +21765,7 @@
     "url_type": "rss",
     "category": "News",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -20115,7 +21776,7 @@
     "url_type": "rss",
     "category": "News",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -20126,7 +21787,7 @@
     "url_type": "rss",
     "category": "News",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -20137,7 +21798,7 @@
     "url_type": "rss",
     "category": "News",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -20148,7 +21809,7 @@
     "url_type": "rss",
     "category": "School",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -20632,7 +22293,7 @@
     "url_type": "rss",
     "category": "News",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -20643,7 +22304,7 @@
     "url_type": "rss",
     "category": "News",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -20654,7 +22315,7 @@
     "url_type": "rss",
     "category": "News",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
@@ -21297,7 +22958,7 @@
   },
   {
     "title": "",
-    "link": "",
+    "link": "https://www.wtol.com/",
     "description": "",
     "url": "https://www.wtol.com/feeds/syndication/rss/news",
     "url_type": "rss",
@@ -21308,7 +22969,7 @@
   },
   {
     "title": "",
-    "link": "",
+    "link": "https://www.wtol.com/",
     "description": "",
     "url": "https://www.wtol.com/feeds/syndication/rss/news/entertainment-news",
     "url_type": "rss",
@@ -21319,7 +22980,7 @@
   },
   {
     "title": "",
-    "link": "",
+    "link": "https://www.wtol.com/",
     "description": "",
     "url": "https://www.wtol.com/feeds/syndication/rss/news/local",
     "url_type": "rss",
@@ -21330,7 +22991,7 @@
   },
   {
     "title": "",
-    "link": "",
+    "link": "https://www.wtol.com/",
     "description": "",
     "url": "https://www.wtol.com/feeds/syndication/rss/news/nation-world",
     "url_type": "rss",
@@ -21341,7 +23002,7 @@
   },
   {
     "title": "",
-    "link": "",
+    "link": "https://www.wtol.com/",
     "description": "",
     "url": "https://www.wtol.com/feeds/syndication/rss/news/politics",
     "url_type": "rss",
@@ -21352,7 +23013,7 @@
   },
   {
     "title": "",
-    "link": "",
+    "link": "https://www.wtol.com/",
     "description": "",
     "url": "https://www.wtol.com/feeds/syndication/rss/news/verify",
     "url_type": "rss",
@@ -21363,29 +23024,29 @@
   },
   {
     "title": "",
-    "link": "",
+    "link": "https://www.wtol.com/",
     "description": "",
     "url": "https://www.wtol.com/feeds/syndication/rss/sports",
     "url_type": "rss",
-    "category": "News, Sports",
+    "category": "News,Sports",
     "location": "Toledo, Ohio",
     "alt_location": "Northwest Ohio",
     "Exact Address": ""
   },
   {
     "title": "",
-    "link": "",
+    "link": "https://www.wtol.com/",
     "description": "",
     "url": "https://www.wtol.com/feeds/syndication/rss/sports/high-school",
     "url_type": "rss",
-    "category": "News, Sports",
+    "category": "News,Sports",
     "location": "Toledo, Ohio",
     "alt_location": "Northwest Ohio",
     "Exact Address": ""
   },
   {
     "title": "",
-    "link": "",
+    "link": "https://www.wtol.com/",
     "description": "",
     "url": "https://www.wtol.com/feeds/syndication/rss/weather/forecast",
     "url_type": "rss",
@@ -21396,18 +23057,40 @@
   },
   {
     "title": "",
-    "link": "",
+    "link": "https://www.wvxu.org/",
+    "description": "",
+    "url": "https://www.wvxu.org/",
+    "url_type": "url",
+    "category": "News",
+    "location": "Cincinnati, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.wtol.com/",
     "description": "",
     "url": "https://www.wvxu.org/podcast/cincinnati-edition/rss.xml",
     "url_type": "rss",
     "category": "Podcast",
     "location": "Cincinnati, Ohio",
-    "alt_location": "Southeast Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
     "title": "",
-    "link": "",
+    "link": "https://www.wvxu.org/",
+    "description": "",
+    "url": "https://www.wvxu.org/tags/clermont-county.rss",
+    "url_type": "rss",
+    "category": "News",
+    "location": "Cincinnati, Ohio",
+    "alt_location": "Southwest Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "https://www.wtol.com/",
     "description": "",
     "url": "https://www.yourohionews.com/",
     "url_type": "url",
@@ -21480,6 +23163,17 @@
     "category": "Government,Social",
     "location": "Columbus, Ohio",
     "alt_location": "Central Ohio",
+    "Exact Address": ""
+  },
+  {
+    "title": "",
+    "link": "",
+    "description": "",
+    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrL5zvFDoy6p-gzRoTCED7Q",
+    "url_type": "rss",
+    "category": "Government",
+    "location": "Clermont County, Ohio",
+    "alt_location": "Southwest Ohio",
     "Exact Address": ""
   },
   {
